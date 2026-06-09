@@ -1,0 +1,31 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.14.3, pytest-9.0.3, pluggy-1.6.0 -- /Users/nikhilkeshetti/Projects/ai-portfolio/projects/wind-turbine-failure-survival-analysis-bench/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/nikhilkeshetti/Projects/ai-portfolio/projects/wind-turbine-failure-survival-analysis-bench
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-7.1.0
+collecting ... collected 20 items
+
+tests/test_data.py::test_shapes PASSED                                   [  5%]
+tests/test_data.py::test_determinism PASSED                              [ 10%]
+tests/test_data.py::test_observed_never_exceeds_horizon PASSED           [ 15%]
+tests/test_data.py::test_censored_observed_at_or_before_true PASSED      [ 20%]
+tests/test_data.py::test_heavy_censoring_regime PASSED                   [ 25%]
+tests/test_data.py::test_worse_condition_fails_sooner PASSED             [ 30%]
+tests/test_metrics.py::test_concordance_perfect PASSED                   [ 35%]
+tests/test_metrics.py::test_concordance_random_is_half PASSED            [ 40%]
+tests/test_metrics.py::test_concordance_respects_censoring PASSED        [ 45%]
+tests/test_metrics.py::test_horizon_auc_perfect PASSED                   [ 50%]
+tests/test_metrics.py::test_integrated_brier_bounds PASSED               [ 55%]
+tests/test_metrics.py::test_calibration_zero_when_matching_km PASSED     [ 60%]
+tests/test_models.py::test_kaplan_meier_cannot_discriminate PASSED       [ 65%]
+tests/test_models.py::test_kaplan_meier_survival_is_monotone PASSED      [ 70%]
+tests/test_models.py::test_cox_recovers_risk_direction PASSED            [ 75%]
+tests/test_models.py::test_weibull_recovers_shape_above_one PASSED       [ 80%]
+tests/test_models.py::test_naive_drops_censored_and_flags_it PASSED      [ 85%]
+tests/test_models.py::test_naive_worse_calibrated_than_cox PASSED        [ 90%]
+tests/test_runner.py::test_run_writes_summary_and_figures PASSED         [ 95%]
+tests/test_runner.py::test_covariate_models_beat_kaplan_meier PASSED     [100%]
+
+============================== 20 passed in 1.32s ==============================

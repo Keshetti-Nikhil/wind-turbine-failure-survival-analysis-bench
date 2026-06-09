@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: wind-turbine-failure-survival-analysis-bench
+message: "A survival-analysis benchmark on 720k turbine-days comparing Kaplan-Meier, Cox PH, Weibull AFT, and a censoring-naive classifier."
+authors:
+  - family-names: "Keshetti"
+    given-names: "Nikhil"
+date-released: "2025-04-28"
+version: "0.5.0"
+license: "MIT"
+url: "https://github.com/Keshetti-Nikhil/wind-turbine-failure-survival-analysis-bench"
